@@ -1,0 +1,14 @@
+# Env
+.env
+
+# Logs
+logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Ignore config
+config/config.json
+node_modules/
